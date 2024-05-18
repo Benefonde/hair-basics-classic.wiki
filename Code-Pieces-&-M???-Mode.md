@@ -1,5 +1,6 @@
 ## Code Pieces
 Literally everyone has trouble with this part
+
 The first [and easiest] code piece is located in the Unlockable tab in the play menu [BEGIN! -> START -> Unlockable]
 It's on the top right corner.
 
