@@ -45,6 +45,6 @@ because why not.
 You've just unlocked Miko Mode! A crucial mode to unlock 3 other modes in the game.
 Miko acts *a little* like NULL, not making any noise when moving around. He does say his voicelines alot more frequently.
 In Miko Mode, you don't actually need the 5th exit since it doesn't spawn anyway, Instead, the 4th exit is **forced** to be the Cafeteria exit, like in Baldi's Basics Birthday Bash.
-He'll do a fake boss intro, because the player can just object Miko from blocking the exit.
+He'll do a fake boss intro, because the player can just object Miko from blocking the exit. Once you beat Miko Mode, you'll unlock the yellow option.
 
 That's it for this page!
