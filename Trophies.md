@@ -99,3 +99,43 @@ Guardian Angel gives you 3 Dwaynes and an item. Don't interact with Guardian Ang
 Doing any of these [except for Guardian Angel] will get you the trophy!
 
 ![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/2f0a38b1-ba5a-4e98-bb97-c211c012613c)
+
+## The Lightest Snack
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/7b3cab77-a139-4a4b-bb98-6f1b52eb2f0f)
+
+Did you know CaseOh is very well hidden in the background for this trophy icon?
+
+You can get this one in any mode, with modifiers. For simplicity, I'm doing this without modifiers.
+
+Take the quarter from Panino [if you're playing in Free, Story, Endless, Pizza, whatever] and go to your left. Take the first Zesty Lay's from the school faculty only room and eat it.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/73e3504a-4e78-4001-9ea3-dcd8870b262d)
+
+Now, go here:
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/7eee4a80-0217-494e-8138-51d46d7da2b6)
+
+To the faculty room where Marty is at. Just take the quarter, it'll be useful later on.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/23c34888-6be2-4273-8c8a-a83aaab641f3)
+
+Find the Este sit's vending machine. Buy some Este sit's and eat them once so you're sure you don't die. **They don't regenerate stamina or give health, they remove both!**
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/4f9f9e2b-9a08-48a5-911a-318eef073d32)
+
+Now, buy your second Zesty Lay's here, in the second cafeteria.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/4abd2b3e-244a-4adc-a8de-7baca39c42f7)
+
+And get your third Zesty Lay's in the first cafeteria.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/955321eb-abd3-4ca2-b295-27790094ab63)
+
+I don't know why but I got the trophy at the 3rd Zesty Lay's. If it does the same for you, you can move on, but if not:
+Fourth Zesty Lay's location. In this classroom.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/9a0acb6d-8599-43a6-a85b-a5a7765dd94d) Got mad because I kept getting sent away from the classroom so I pressed a debug key to get there quicker lol
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/337babd0-b5f3-45c5-9f92-689ac225326e)
+
+You should get the trophy after eating all 5 items!
