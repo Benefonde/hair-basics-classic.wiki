@@ -9,7 +9,7 @@ It's on the top right corner.
 Click on it, then go to the next code piece. If you quit before the animation ends, it might bug out!
 
 The second one is in the How Items Work menu [BEGIN! -> INFO -> HOW ITEMS WORK]
-** Use arrow keys to go up and down!**
+**Use arrow keys to go up and down!**
 It's on the bottom right corner.
 
 ![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/4e64c562-5385-4a0a-95ff-d7b647366da4)
@@ -24,7 +24,7 @@ It's on the shine, *near*  OPTIONS.
 If you don't see it, it's specifically above the O.
 
 The fourth and last one is located in the credits. [BEGIN! -> INFO -> CREDITS]
-** Use arrow keys to go up and down!**
+**Use arrow keys to go up and down!**
 It's directly in the center of the Big Ball.
 
 ![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/87529173-c7f8-4003-a25a-1a5c5b22bb45)
