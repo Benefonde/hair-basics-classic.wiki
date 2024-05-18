@@ -69,9 +69,6 @@ To get this trophy, you need to set your FPS to 2763 [BEGIN! -> OPTIONS -> GRAPH
 
 ![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/286eddec-c2b1-41d6-9f9a-c6d8d914220f)
 
-
-![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/263e1e7f-66dd-4907-bb69-1fcef2c599ad)
-
 Congrattation.
 
 ## Dwayne Debt
