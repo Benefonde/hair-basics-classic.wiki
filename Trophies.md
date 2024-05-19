@@ -134,8 +134,42 @@ And get your third Zesty Lay's in the first cafeteria.
 I don't know why but I got the trophy at the 3rd Zesty Lay's. If it does the same for you, you can move on, but if not:
 Fourth Zesty Lay's location. In this classroom.
 
-![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/9a0acb6d-8599-43a6-a85b-a5a7765dd94d) Got mad because I kept getting sent away from the classroom so I pressed a debug key to get there quicker lol
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/ee5de354-2d64-45c3-a756-608c0046e7c4)
 
-![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/337babd0-b5f3-45c5-9f92-689ac225326e)
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/047f9ac0-3a66-4826-b6cc-c4c80d51a77d)
 
 You should get the trophy after eating all 5 items!
+
+## Secrets of the Ball
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/b9a474e6-252d-40d5-bab2-c42ccf822553)
+
+Pizza Mode time!
+
+The first secret is right next to this Stupid Rat, the classroom nearby has a CSODA that you can use to destroy it.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/d614ea89-80d1-44fd-af71-48a7739a4fcf)
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/a2608c49-0d22-40b3-a02f-9e792f9b206d)
+
+The second secret is near the big room [or help room] enterance, and also in the same hallway as a long line of toppings.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/2abf9c17-e2ef-4dbd-88a2-dd8651ddee10)
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/dd55aa34-d2a0-4cc0-b116-bcfea0060a66)
+
+The third and final secret is in the first cafeteria, in the same place where the Pillar John door opens at 17/17 Dwaynes.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/1f4188a9-20d0-482a-9155-647831ff12b1)
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/fe09a36b-b1f8-4f80-aac9-f58fd7c06688)
+
+Entering all 3 secrets gives you the trophy.
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/90ff8932-5281-45bf-b4f8-45d6b5cb85dc)
+
+## Give me it all!
+
+![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/bda3e419-6241-49ec-ba72-5e84635e51a0)
+
+**Toppings in secrets are required. Stupid rats are not.**
