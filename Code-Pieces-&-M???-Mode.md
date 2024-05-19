@@ -21,7 +21,7 @@ It's on the shine, *near*  OPTIONS.
 
 ![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/0808b5f1-e65c-4268-9154-f731cd8e94e9)
 
-If you don't see it, it's specifically above the O.
+If you don't see it, it's specifically above the second O.
 
 The fourth and last one is located in the credits. [BEGIN! -> INFO -> CREDITS]
 **Use arrow keys to go up and down!**
