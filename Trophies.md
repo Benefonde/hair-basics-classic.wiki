@@ -167,9 +167,3 @@ The third and final secret is in the first cafeteria, in the same place where th
 Entering all 3 secrets gives you the trophy.
 
 ![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/90ff8932-5281-45bf-b4f8-45d6b5cb85dc)
-
-## Give me it all!
-
-![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/bda3e419-6241-49ec-ba72-5e84635e51a0)
-
-**Toppings in secrets are required. Stupid rats are not.**
