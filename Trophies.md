@@ -167,3 +167,76 @@ The third and final secret is in the first cafeteria, in the same place where th
 Entering all 3 secrets gives you the trophy.
 
 ![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/90ff8932-5281-45bf-b4f8-45d6b5cb85dc)
+
+## Give Me It All!
+
+It used to break the rule of capitalization in trophies until v1.5.
+
+Most toppings are either in hallways or in the secrets. Some are hidden in rooms!
+This section will only show you the ones that are a little harder to find in the halls or ones that are in rooms.
+
+Maybe you go to the faculty room on the left first. That one has a topping.
+
+![image](https://github.com/user-attachments/assets/f08db79f-5581-4a21-b68a-a6a4efd99051)
+
+Close to Alger's Office and the first cafeteria is a Toppin hiding near the faculty room. 
+
+![image](https://github.com/user-attachments/assets/f6ffad40-88c5-4a0f-aeec-cf5f4e468ce8)
+
+There's one in this faculty room:
+
+![image](https://github.com/user-attachments/assets/775859a0-56a4-4329-8865-9a160a00743d)
+
+And this one is exclusive to Pizza mode because it's full of toppings!
+
+![image](https://github.com/user-attachments/assets/3b890fcc-9101-4431-a67b-d7cf4928f631)
+
+There is one in the first cafeteria.
+
+![image](https://github.com/user-attachments/assets/453872c9-7223-4e92-9d18-e679dfd6e892)
+
+In the room with a globe, there's another topping.
+
+![image](https://github.com/user-attachments/assets/2447b728-a0e2-4a2e-98aa-85005173a974)
+
+Here are some toppings and a Toppin in this hallway.
+
+![image](https://github.com/user-attachments/assets/bba77688-e907-4831-9fd2-8a11c8923198)
+
+There is a Toppin in this hallway.
+
+![image](https://github.com/user-attachments/assets/6c2a7929-d33c-46a2-9514-aefcfefb7bb5)
+
+Here are some hidden toppings behind a Stupid Rat.
+
+![image](https://github.com/user-attachments/assets/b19afe7f-cdff-4906-8c76-b4e187963808)
+
+### Give Me It All! - Hallway toppings that are easy to find
+
+These toppings you will definitely find in your run. Skip this section if you can find these on your own.
+
+Here's the (probably) first batch of toppings you'll find. I already got some by accident.
+
+![image](https://github.com/user-attachments/assets/2bbc9037-d0a1-42ad-ac76-79411f0ce144)
+
+Here's a topping near the red room.
+
+![image](https://github.com/user-attachments/assets/2e0511ce-7c30-432c-8dd7-2f54f59cfefd)
+
+There's a looong batch of toppings in this hallway.
+
+![image](https://github.com/user-attachments/assets/451884a3-29d8-4835-97af-69b9339c9eae)
+
+The next is near Alger's Office.
+
+![image](https://github.com/user-attachments/assets/b02552eb-110d-4305-9397-5ad4f3332b6f)
+
+This one is near the first cafeteria.
+
+![image](https://github.com/user-attachments/assets/cfe9eeb0-d2be-4222-9e36-30d8a270dd09)
+
+And this one is in the second cafeteria.
+
+![image](https://github.com/user-attachments/assets/ecfcb37a-ce1a-4120-9936-7e5382b86eeb)
+
+The rest are in the secrets or in the rooms shown on the first section of this trophy.
