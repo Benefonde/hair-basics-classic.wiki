@@ -67,7 +67,7 @@ No, it's not 69.
 
 To get this trophy, you need to set your FPS to 2763 [BEGIN! -> OPTIONS -> GRAPHICS -> FPS (2763)], then collect a dwayne. After that, you can set your FPS back to whatever you had it. The default is 60.
 
-## If it doesn't work, make sure you turn off V-Sync before pressing enter to save the FPS as V-Sync does NOT let you edit your FPS.
+If it doesn't work, make sure you turn off V-Sync before pressing enter to save the FPS as V-Sync does NOT let you edit your FPS.
 
 ![image](https://github.com/Benefonde/hair-basics-classic/assets/80904546/286eddec-c2b1-41d6-9f9a-c6d8d914220f)
 
